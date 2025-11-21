@@ -1,0 +1,30 @@
+.awards-list {
+    display: flex;
+    justify-content: space-between; /* Adjust spacing between items */
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    flex-wrap: wrap; /* Allow items to wrap to the next line on smaller screens */
+  }
+  
+  .awards_content_each {
+    width: 30%; /* Adjust the width for each list item on larger screens */
+    margin-bottom: 20px; /* Add some space between items when wrapping */
+  }
+  
+  .awards_content_each--img img {
+    width: 100%; /* Ensures images fit within the container */
+    height: auto; /* Maintains aspect ratio */
+  }
+  
+  /* For mobile screens (max-width: 767px), make the items stack vertically */
+  @media (max-width: 767px) {
+    .awards-list {
+      flex-direction: column; /* Stack the items vertically */
+      align-items: center; /* Center the items */
+    }
+  
+    .awards_content_each {
+      width: 90%; /* Make each item take more width on mobile */
+    }
+  }

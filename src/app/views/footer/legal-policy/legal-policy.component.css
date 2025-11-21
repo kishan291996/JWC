@@ -1,0 +1,64 @@
+.breadcrumb {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    background-color: #f5f2ed;
+  }
+  
+  .breadcrumb li {
+    margin: 0;
+  }
+  
+  .breadcrumb li:not(:last-child)::after {
+    content: "/";
+    margin: 0 4px;
+  }
+  
+  .breadcrumb a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .breadcrumb li[aria-current="page"] {
+    font-weight: bold;
+    /* Optional: to highlight the current page */
+  }
+  .sub_page_content .sidebarnav li h2{
+    color: #4b4847;
+    border-top: 1px solid #FFFFFF;
+    font-size: 12px;
+    text-transform: uppercase;
+    position: relative;
+    display: block;
+    text-decoration: none;
+    margin-bottom: 0;
+    font-family: inherit;
+    line-height: 18px;
+  }
+  .sub_page_header h1 {
+    font-size: 44px;
+    line-height: 54px;
+}
+.section_heading.text-center.section_heading--title h1::before{
+    left: calc(50% - 23px);
+}
+.section_heading--title h1::before {
+    
+    content: "";
+    position: absolute;
+    width: 52px;
+    top: 0px;
+    left: 0;
+    height: 2px;
+    background: var(--data-lineColor);
+}
+.section_heading--title h1{
+    position: relative;
+    padding: 25px 0 5px;
+    max-width: 850px;
+    color: var(--data-titleColor);
+}
+.section_heading.text-center.section_heading--title h1{
+    display: inline-block;
+}

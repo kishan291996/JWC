@@ -1,0 +1,25 @@
+.otp-cta {
+    width: 100%;
+}
+#loginModal .modal-dialog {
+    padding: 24px 8px;
+    margin-top: 80px;
+}
+
+#loginModal .modal-title {
+    padding-bottom: 16px;
+}
+.error-text {
+    color: #ce0037;
+    font-size: 14px;
+    font-weight: 300;
+    margin: -15px 0 10px;
+}
+
+.otp-valid-text {
+    color: green;
+}
+.otp-options {
+    display: flex;
+    margin-top: 6px;
+}

@@ -1,0 +1,50 @@
+/* To Over Right blue color for actie slide in gallery section*/
+/* .swiper-pagination-bullet-active {
+    opacity: 1;
+    background: var(--swiper-pagination-color, var(--swiper-theme-color)) !important;
+} */
+
+.jwc-lportal .content3,
+.jwc-lportal .content3 p {
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.wedding-icon {
+    width: 80px;
+    margin-right: 20px;
+}
+.event_short_details_title h1 {
+    font-size: 24px;
+    line-height: 36px;
+}
+.cec_event_details_data_each h3{
+    font-size: 24px;
+    line-height: 36px;
+}
+.breadcrumb {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    background-color: #f5f2ed;
+  }
+  
+  .breadcrumb li {
+    margin: 0;
+  }
+  
+  .breadcrumb li:not(:last-child)::after {
+    content: "/";
+    margin: 0 4px;
+  }
+  
+  .breadcrumb a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .breadcrumb li[aria-current="page"] {
+    font-weight: bold;
+    /* Optional: to highlight the current page */
+  }

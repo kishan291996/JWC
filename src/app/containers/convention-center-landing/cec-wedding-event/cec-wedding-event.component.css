@@ -1,0 +1,44 @@
+.banner-new{
+    position: relative;
+    top: 35px;
+}
+
+.content3{
+    display: block;
+    overflow: visible;
+}
+
+.pt-150{
+    padding-top: 150px;
+}
+.breadcrumb {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    background-color: #f5f2ed;
+  }
+  
+  .breadcrumb li {
+    margin: 0;
+  }
+  
+  .breadcrumb li:not(:last-child)::after {
+    content: "/";
+    margin: 0 8px;
+  }
+  
+  .breadcrumb a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .breadcrumb li[aria-current="page"] {
+    font-weight: bold;
+    /* Optional: to highlight the current page */
+  }
+  .explorevenues_wrapper_each_copy h3{
+    font-size: 24px;
+    line-height: 36px;
+    padding-bottom: 0;
+  }

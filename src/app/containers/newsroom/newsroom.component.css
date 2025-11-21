@@ -1,0 +1,78 @@
+.prs-rleas {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.download-icon{
+    margin-left: 150px;
+    /* cursor: pointer; */
+}
+
+@media all and (max-width: 767px){
+    .download-icon{
+        margin-left: 100px;
+        /* cursor: pointer; */
+    }
+}
+
+@media all and (max-width: 500px){
+    .download-icon{
+        margin-left: 0px;
+        margin-right: 50px;
+        float: right;
+    }
+}
+
+.scrollabe-cls {
+    overflow: scroll !important;
+    padding-bottom: 20px;
+}
+
+.jwc-lportal .link_underline {
+    color: #a67d54;
+    text-decoration: underline;
+}
+.new-room .new-room-css{
+    padding: 10px 0px 20px 0px;
+    border-bottom: 1px solid #c3c6c3;
+}
+
+@media (max-width: 1599px) {
+    #press-releases h1 {
+        font-size: 44px;
+        line-height: 54px;
+        position: relative;
+        padding: 25px 0 5px;
+        max-width: 850px;
+        color: #4B4847;
+    }
+    #press-releases .section_heading--title h1::before {
+        content: "";
+        position: absolute;
+        width: 52px;
+        top: 0px;
+        left: 0;
+        height: 2px;
+        background: var(--data-lineColor);
+    }
+    .press-release-list h2 {
+        font-size: 24px;
+        line-height: 36px;
+    }
+     .jwc-lportal .press-release .press-release-list h2 {
+        padding: 10px 100px 10px 0px;
+    }
+    #certificate h3 {
+        font-size: 24px;
+        line-height: 36px;
+    }
+    #in-the-news h3 {
+        font-size: 20px;
+        line-height: 26px;
+    }
+}
+::ng-deep .jwc-lportal .sub_page_content .sidebarnav .nav-item a {
+    padding: 24px 30px;
+    display: block;
+    text-decoration: none;
+}

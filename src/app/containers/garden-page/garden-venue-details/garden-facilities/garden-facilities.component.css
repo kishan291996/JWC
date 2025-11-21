@@ -1,0 +1,56 @@
+.breadcrumb {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    background-color: #f5f2ed;
+  }
+  
+  .breadcrumb li {
+    margin: 0;
+  }
+  
+  .breadcrumb li:not(:last-child)::after {
+    content: "/";
+    margin: 0 4px;
+  }
+  
+  .breadcrumb a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .breadcrumb li[aria-current="page"] {
+    font-weight: bold;
+    /* Optional: to highlight the current page */
+  }
+  .section_heading--title h1{
+    font-size: 44px;
+    line-height: 54px;
+    padding: 25px 0 5px;    
+  }
+  .section_heading--title h1::before{
+    
+      content: "";
+      position: absolute;
+      width: 52px;
+      top: 0px;
+      left: 16px;
+      height: 2px;
+      background: var(--data-lineColor);
+    }
+  
+  .our_space_lists h3{
+    font-size: 20px;
+    line-height: 26px;
+  }
+  .publicsafety_wrapper h3{
+    font-size: 24px;
+    line-height: 36px;
+  }
+  .parking_management h3{
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  

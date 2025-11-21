@@ -1,0 +1,18 @@
+@media (max-width: 1599px) {
+    .icons_wrapper .icons_items .icons_items--text h3{
+        font-weight: bold;
+        font-family: "Montserrat", sans-serif;
+        font-size: 28px;
+        margin-bottom: 4px;
+        line-height: 26px;
+    }
+    .things_know_title h3 {
+        font-size: 24px;
+        line-height: 36px;
+        font-family: "Marcellus", serif;
+    }
+    .event_short_details_2_title h2{
+        font-size: 24px;
+        line-height: 36px;
+    }
+}

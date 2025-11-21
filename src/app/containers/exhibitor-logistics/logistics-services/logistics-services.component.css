@@ -1,0 +1,29 @@
+.breadcrumb {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    background-color: #f5f2ed;
+  }
+  
+  .breadcrumb li {
+    margin: 0;
+  }
+  
+  .breadcrumb li:not(:last-child)::after {
+    content: "/";
+    margin: 0 4px;
+  }
+  
+  .breadcrumb a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .breadcrumb li[aria-current="page"] {
+    font-weight: bold;
+    /* Optional: to highlight the current page */
+  }
+  .sticky_menu_wrapper ul li {
+    display: block;
+  }

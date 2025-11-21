@@ -1,0 +1,75 @@
+/* .jwc-lportal .kma_text_wrapper h1 > *, 
+.jwc-lportal .kma_text_wrapper h4 > *,
+.jwc-lportal .section_heading--title > *,
+.jwc-lportal .section_heading--text > *{
+    margin-bottom: 0;
+}
+.jwc-lportal .kma_text_wrapper h1 > *{
+    font-size: 60px;
+}
+.jwc-lportal .kma_text_wrapper h4 > *{
+    font-size: 24px;
+}
+.jwc-lportal .section_heading--title > *{
+    font-size: 50px;
+}
+.jwc-lportal .section_heading--text > *{
+    font-size: 20px;
+}
+.jwc-lportal .experiences_slider_each_copy h2 > *{
+    font-size: 28px;
+}
+.jwc-lportal .exhibitor-login .txt-aln{
+    text-align: right;
+}
+
+@media all and (max-width: 1599px){
+    .jwc-lportal .kma_text_wrapper h1 > *{
+        font-size: 40px
+    }
+    .jwc-lportal .kma_text_wrapper h4 > *{
+        font-size: 18px;
+    }
+    .jwc-lportal .section_heading--text > *{
+        font-size: 15px;
+    }
+    .jwc-lportal .experiences_slider_each_copy h2 > *{
+        font-size: 22px;
+    }
+}
+@media all and (max-width: 767px){
+    .jwc-lportal .kma_text_wrapper h1 > *{
+        font-size: 30px;
+    }
+    .jwc-lportal .section_heading--title > *{
+        font-size: 28px;
+    }
+    .jwc-lportal .section_heading--text > *{
+        font-size: 14px;
+    }
+    .jwc-lportal .exhibitor-login .txt-aln{
+        text-align: left;
+    }
+} */
+@media (max-width: 1599px){    
+    .jwc-lportal h2.different-fs{
+        font-size: 30px;
+        line-height: 35px;
+    }
+}
+@media (max-width: 991px){    
+    .jwc-lportal h2.different-fs{
+        font-size: 26px;
+        line-height: 32px;
+    }
+}
+.section_heading.section_heading--title.section_heading--text.content2 p.different-fs { 
+    font-size: 30px;
+    line-height: 35px;
+    position: relative;
+    padding: 25px 0 5px;
+    max-width: 850px;
+    color: var(--data-titleColor);
+    font-weight: 500;
+    font-family: "Marcellus", serif;
+}

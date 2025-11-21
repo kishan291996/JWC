@@ -1,0 +1,71 @@
+/* .jwc-lportal .content3 a{
+    color: #007bff;
+    text-decoration: none;
+}
+.jwc-lportal .content3 a:hover{
+    color: #007bff;
+    text-decoration: underline;
+} */
+.jwc-lportal .event_services.jwg_event_services .cta-sec.icon.rh:before{
+    visibility: hidden;
+}
+.jwc-lportal .jwc_inquiry_form .error-text, .jwc-lportal .contactus_form .error-text{
+    color: #CE0037;
+    font-size: 14px;
+    font-weight: 300;
+    margin: -15px 0 10px;
+}
+/*SEO h1 tag css*/
+.jwc-lportal h1.custom-seo-heading {
+    font-size: 50px;
+    line-height: 60px;
+}
+.jwc-lportal .section_heading--title h1.custom-seo-heading {
+    position: relative;
+    padding: 25px 0 5px;
+    max-width: 850px;
+    color: var(--data-titleColor);
+}
+.jwc-lportal .section_heading--title h1.custom-seo-heading:before {
+    content: "";
+    position: absolute;
+    width: 52px;
+    top: 0;
+    left: 0;
+    height: 2px;
+    background: var(--data-lineColor);
+}
+@media (max-width: 1599px){
+    .jwc-lportal h1.custom-seo-heading {
+    font-size: 44px;
+    line-height: 54px;}
+}
+@media (max-width: 991px){
+    .jwc-lportal h1.custom-seo-heading {
+    font-size: 38px;
+    line-height: 50px;}
+}
+
+.banner-btn {
+    color: #ffffff !important;
+    border: 1px solid #ffffff !important;
+    background: transparent !important;
+}
+/*SEO h1 tag css end*/
+/* Remove below css while pushing to MASTER branch */
+.events_slider_each_copy--date p{
+    margin-bottom: 0px; }
+.events_slider_each_copy--date::after {
+    content: "" !important; }
+/* This is only for PRODUCTION branch     */
+
+.consent {
+    display: flex !important;
+    color: inherit !important;
+    text-decoration: none !important;
+}
+
+.consent a {
+    color: #af8f63;
+    text-decoration: underline;
+}

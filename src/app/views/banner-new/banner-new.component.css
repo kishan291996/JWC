@@ -1,0 +1,9 @@
+.jwc-lportal .kma_with_dots_big_img .swiper-slide img.big_img--deskop,
+.jwc-lportal .kma_with_dots_big_img .swiper-slide img.big_img--mobile{
+    height: 100vh;
+    -o-object-fit: cover;
+    object-fit: cover;
+    -o-object-position: center;
+    object-position: center;
+    margin-top: -40px;
+}

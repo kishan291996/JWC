@@ -1,0 +1,62 @@
+.jwc-mt-35 {
+    margin-top: 35px;
+}
+
+.hide-in-desktop {
+    display: none;
+}
+
+.hide-in-mobile {
+    display: block;
+}
+
+@media all and (max-width: 767px) {
+    .hide-in-mobile {
+      display: none; 
+    } 
+    .hide-in-desktop {
+        display: block;
+    }
+}
+.breadcrumb {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    background-color: #f5f2ed;
+  }
+  
+  .breadcrumb li {
+    margin: 0;
+  }
+  
+  .breadcrumb li:not(:last-child)::after {
+    content: "/";
+    margin: 0 4px;
+  }
+  
+  .breadcrumb a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .breadcrumb li[aria-current="page"] {
+    font-weight: bold;
+    /* Optional: to highlight the current page */
+  }
+  .event_short_details_title h1{
+    font-size: 24px;
+    line-height: 36px;
+  }
+  .cec_event_details h3{
+    font-size: 24px;
+    line-height: 36px;
+  }
+.time p.content2 {
+    margin-bottom: 4px;
+}
+
+.cec_event_details_data .time ul li{
+    float: right;
+    width: 100%;
+}
